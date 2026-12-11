@@ -3,7 +3,7 @@
 
 package:
   name: r-dqrng
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd02ca210aa40db5a3dfff317ab721c0eea3a94d6effdaf1068a527710393e9c
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
